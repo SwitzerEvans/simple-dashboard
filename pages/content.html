@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <div id="sidebar" class="sidebar">
+        <div class="close-icon-container">
+            <h2 id="close-icon">X</h2>
+        </div>
+        <h2 id="user-name">Evans</h2>
+        <a href="../index.html">Dashboard</a>
+        <a href="./content.html" id="focused-page">Content</a>
+        <a href="./likes.html">Likes</a>
+        <a href="./comments.html">Comments</a>
+        <a href="./shares.html">Shares</a>
+
+        <div class="mode-container">
+            <div class="logout-btn">Logout</div>
+        </div>
+    </div>
+
+    <!-- Main Dashboard Area -->
+    <div class="main-content" id="main-content">
+
+        <!-- Top Header -->
+        <div class="header">
+            <div id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="search-container">
+                <img src="../assets/search.png">
+                <input type="search" placeholder="Search here...">
+            </div>
+            <img src="../assets/portfolio-image.jpg" class="profile-img">
+        </div>
+
+        <div class="section-name">
+            <h2>Contents</h2>
+        </div>
+        <!-- Summary Cards -->
+        <div class="cards">
+            <div class="card">
+                <h3>Total Posts</h3>
+                <p id="passedStudents">25,120</p>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <h2>Recent Posts</h2>
+            <table>
+                <tr>
+                    <th>Posts</th>
+                    <th>Date</th>
+                    <th>Likes</th>
+                    <th>Comments</th>
+                    <th>Shares</th>
+                </tr>
+                <tr>
+                    <td>HTTP status Codes</td>
+                    <td>2025-08-12</td>
+                    <td>4023</td>
+                    <td>367</td>
+                    <td>25</td>
+                </tr>
+                <tr>
+                    <td>Star pattern in JAVA</td>
+                    <td>2025-08-13</td>
+                    <td>2000</td>
+                    <td>100</td>
+                    <td>890</td>
+                </tr>
+                <tr>
+                    <td>Types of servers</td>
+                    <td>2022-08-14</td>
+                    <td>3792</td>
+                    <td>145</td>
+                    <td>371</td>
+                </tr>
+                <tr>
+                    <td>Types of IP Address</td>
+                    <td>2022-02-16</td>
+                    <td>7455</td>
+                    <td>231</td>
+                    <td>680</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../script.js"></script>
+</body>
+
+</html>

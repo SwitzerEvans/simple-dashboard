@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <div id="sidebar" class="sidebar">
+        <div class="close-icon-container">
+            <h2 id="close-icon">X</h2>
+        </div>
+        <h2 id="user-name">Evans</h2>
+        <a href="./index.html" id="focused-page">Dashboard</a>
+        <a href="./pages/content.html">Content</a>
+        <a href="./pages/likes.html">Likes</a>
+        <a href="./pages/comments.html">Comments</a>
+        <a href="./pages/shares.html">Shares</a>
+
+        <div class="mode-container">
+            <div class="logout-btn">Logout</div>
+            <div id="about">
+                <a href="#">about us</a>
+                <a href="#">contact us</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Dashboard Area -->
+    <div class="main-content" id="main-content">
+
+        <!-- Top Header -->
+        <div class="header">
+            <div id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="search-container">
+                <img src="./assets/search.png">
+                <input type="search" placeholder="Search here...">
+            </div>
+            <img src="./assets/portfolio-image.jpg" class="profile-img">
+        </div>
+
+        <div class="section-name">
+            <h2>Dashboard</h2>
+        </div>
+        <!-- Summary Cards -->
+        <div class="cards">
+            <div class="card">
+                <h3>Total Likes</h3>
+                <p id="totalStudents">50,120</p>
+            </div>
+            <div class="card">
+                <h3>Comments</h3>
+                <p id="passedStudents">25,120</p>
+            </div>
+            <div class="card">
+                <h3>Shares</h3>
+                <p id="failedStudents">10,320</p>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <h2>Recent Activity</h2>
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Joined</th>
+                    <th>Type</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>Prem Shahi</td>
+                    <td>prenshahi@gmail.com</td>
+                    <td>2025-08-12</td>
+                    <td>New</td>
+                    <td>Shared</td>
+                </tr>
+                <tr>
+                    <td>Donald Mike</td>
+                    <td>donaldmike@gmail.com</td>
+                    <td>2025-08-13</td>
+                    <td>Member</td>
+                    <td>liked</td>
+                </tr>
+                <tr>
+                    <td>Frank Johnson</td>
+                    <td>frankjohnson@gmail.com</td>
+                    <td>2022-08-14</td>
+                    <td>Member</td>
+                    <td>liked</td>
+                </tr>
+                <tr>
+                    <td>Andrew Elizabeth</td>
+                    <td>andrewelizabeth@gmail.com</td>
+                    <td>2022-02-16</td>
+                    <td>New</td>
+                    <td>Shared</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="./script.js"></script>
+</body>
+
+</html>

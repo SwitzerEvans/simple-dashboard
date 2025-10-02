@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comments</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <div id="sidebar" class="sidebar">
+        <div class="close-icon-container">
+            <h2 id="close-icon">X</h2>
+        </div>
+        <h2 id="user-name">Evans</h2>
+        <a href="../index.html">Dashboard</a>
+        <a href="./content.html">Content</a>
+        <a href="./likes.html">Likes</a>
+        <a href="./comments.html" id="focused-page">Comments</a>
+        <a href="./shares.html">Shares</a>
+
+        <div class="mode-container">
+            <div class="logout-btn">Logout</div>
+        </div>
+    </div>
+
+    <!-- Main Dashboard Area -->
+    <div class="main-content" id="main-content">
+
+        <!-- Top Header -->
+        <div class="header">
+            <div id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="search-container">
+                <img src="../assets/search.png">
+                <input type="search" placeholder="Search here...">
+            </div>
+            <img src="../assets/portfolio-image.jpg" class="profile-img">
+        </div>
+
+        <div class="section-name">
+            <h2>Comments</h2>
+        </div>
+        <!-- Summary Cards -->
+        <div class="cards">
+            <div class="card">
+                <h3>Total Comments</h3>
+                <p id="passedStudents">50,120</p>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <h2>Recent Comments</h2>
+            <table>
+                <tr>
+                    <th>Names</th>
+                    <th>Posts</th>
+                    <th>Date</th>
+                </tr>
+                <tr>
+                    <td>Prem Shahi</td>
+                    <td>HTTP status Codes</td>
+                    <td>2025-08-12</td>
+                </tr>
+                <tr>
+                    <td>Donald Mike</td>
+                    <td>Star pattern in JAVA</td>
+                    <td>2025-08-13</td>
+                </tr>
+                <tr>
+                    <td>Frank Johnson</td>
+                    <td>frankjohnson@gmail.com</td>
+                    <td>2022-08-14</td>
+                </tr>
+                <tr>
+                    <td>Andrew Elizabeth</td>
+                    <td>Types of servers</td>
+                    <td>2022-02-16</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../script.js"></script>
+</body>
+
+</html>
